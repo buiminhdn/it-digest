@@ -1,0 +1,46 @@
+{
+  "video_id": "HIHqmE8U8Og",
+  "title": "Trả Lời \"Tùy Use Case\" Khi Chọn SQL/NoSQL Sẽ Khiến Bạn Trượt System Design! TechCraft Deep Dive P5",
+  "channel": "TechCraft Official",
+  "channel_id": "UCh-RdIcgtv6aCLp3nUKUklQ",
+  "published": "2026-12-03T08:02:16+00:00",
+  "url": "https://www.youtube.com/watch?v=HIHqmE8U8Og",
+  "thumbnail": "https://i.ytimg.com/vi/HIHqmE8U8Og/mqdefault.jpg",
+  "core": "Khi trả lời phỏng vấn System Design về SQL vs NoSQL, cần phân tích đánh đổi dựa trên bối cảnh hệ thống thay vì trả lời lý thuyết chung chung.",
+  "sections": [
+    {
+      "heading": "Bẫy câu trả lời 'tùy use case'",
+      "timestamp": "00:00",
+      "points": [
+        "Trả lời 'tùy use case' gây mất điểm vì không thể hiện được khả năng phân tích yêu cầu và sự đánh đổi kỹ thuật."
+      ]
+    },
+    {
+      "heading": "Framework 5 yếu tố lựa chọn",
+      "timestamp": "01:35",
+      "points": [
+        "Đánh giá cấu trúc dữ liệu, kiểu truy vấn (join hay key-value), độ nhất quán (ACID hay Eventual), khả năng mở rộng (dọc hay ngang) và đặc trưng Read/Write heavy."
+      ]
+    },
+    {
+      "heading": "Cạm bẫy tư duy phổ biến",
+      "timestamp": "04:20",
+      "points": [
+        "Tránh mặc định hệ thống lớn phải dùng NoSQL, không chọn công nghệ trước khi xác định rõ yêu cầu bài toán."
+      ]
+    },
+    {
+      "heading": "Cấu trúc 3 bước trả lời chuẩn",
+      "timestamp": "06:04",
+      "points": [
+        "Xác định yêu cầu hệ thống, đưa ra lựa chọn công nghệ và giải thích rõ sự đánh đổi kèm giải pháp xử lý như denormalization."
+      ]
+    }
+  ],
+  "topics": [
+    "System Design",
+    "SQL vs NoSQL",
+    "Phỏng vấn IT"
+  ],
+  "summarized_at": "2026-12-03T21:58:31.034204+00:00"
+}
