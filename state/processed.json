@@ -124,5 +124,11 @@
     "status": "skipped",
     "reason": "short",
     "date": "2026-12-08"
+  },
+  "ZPW3pvA3WLk": {
+    "attempts": 1,
+    "status": "failed",
+    "error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
+    "date": "2026-12-09"
   }
 }
