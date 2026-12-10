@@ -1,0 +1,21 @@
+{
+  "highlights": [
+    "Microservices là giải pháp quản trị giúp mở rộng quy mô nhân sự và phân chia trách nhiệm phát triển phần mềm.",
+    "Kiến trúc microservices làm tăng độ phức tạp kỹ thuật nhưng giúp liên kết lỏng lẻo, cách ly sự cố giữa các dịch vụ.",
+    "Các service giao tiếp và tháo rời độc lập nhờ ứng dụng API, Message Queue, Outbox hoặc Saga.",
+    "Làm chủ hệ thống đòi hỏi rèn luyện tư duy phân tích sự cố trên môi trường thực tế và đánh giá đánh đổi kỹ thuật."
+  ],
+  "themes": [
+    {
+      "title": "Thiết kế và phát triển hệ thống phần mềm",
+      "points": [
+        "Kiến thức hệ thống chuyên sâu bao gồm Backend Engineering, Database Internals, Distributed Systems và System Design.",
+        "Mô hình Microservices giúp tháo gỡ nút thắt quy trình làm việc bằng cách phân chia thành nhiều team và database riêng biệt."
+      ],
+      "video_ids": [
+        "TEKsgS9UJ9o",
+        "y46L0JSdEGg"
+      ]
+    }
+  ]
+}

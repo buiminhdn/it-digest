@@ -1,0 +1,41 @@
+{
+  "video_id": "y46L0JSdEGg",
+  "title": "Nghịch Lý Microservices: Vì Sao Tách Service Không Phải Để Scale Server?",
+  "channel": "TechCraft Official",
+  "channel_id": "UCh-RdIcgtv6aCLp3nUKUklQ",
+  "published": "2026-12-09T11:30:15+00:00",
+  "url": "https://www.youtube.com/watch?v=y46L0JSdEGg",
+  "thumbnail": "https://i.ytimg.com/vi/y46L0JSdEGg/mqdefault.jpg",
+  "core": "Microservices không nhằm đơn giản hóa code hay scale server, mà là giải pháp quản trị giúp scale đội ngũ nhân sự và phân chia trách nhiệm phát triển phần mềm.",
+  "sections": [
+    {
+      "heading": "Monolith và Microservices",
+      "timestamp": "01:00",
+      "points": [
+        "Monolith gồm 1 team, 1 database, 1 lần deploy; Microservices tăng lên 10 team, 10 database và hàng trăm lần deploy."
+      ]
+    },
+    {
+      "heading": "Mục đích thực sự của Microservices",
+      "timestamp": "02:29",
+      "points": [
+        "Microservices làm tăng độ phức tạp kỹ thuật nhưng giải quyết nút thắt cổ chai trong quy trình làm việc của nhiều người.",
+        "Bản chất Microservices là công cụ Scale Team (mở rộng nhân sự) chứ không chỉ đơn thuần là Scale Server."
+      ]
+    },
+    {
+      "heading": "Nguyên lý Loose Coupling",
+      "timestamp": "03:41",
+      "points": [
+        "Liên kết lỏng lẻo giúp sự cố ở service này (như thông báo) không làm sập service khác (như thanh toán).",
+        "Giao tiếp qua API, Message Queue, Outbox hay Saga giúp tháo rời hoặc thay thế từng service mà không ảnh hưởng toàn hệ thống."
+      ]
+    }
+  ],
+  "topics": [
+    "Microservices",
+    "System Architecture",
+    "Loose Coupling"
+  ],
+  "summarized_at": "2026-12-10T11:02:33.255045+00:00"
+}

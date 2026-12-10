@@ -1,0 +1,32 @@
+{
+  "video_id": "TEKsgS9UJ9o",
+  "title": "TechCraft – Nghệ thuật công nghệ | Beyond Code. Understand Systems.",
+  "channel": "TechCraft Official",
+  "channel_id": "UCh-RdIcgtv6aCLp3nUKUklQ",
+  "published": "2026-12-10T01:37:40+00:00",
+  "url": "https://www.youtube.com/watch?v=TEKsgS9UJ9o",
+  "thumbnail": "https://i.ytimg.com/vi/TEKsgS9UJ9o/mqdefault.jpg",
+  "core": "TechCraft tập trung đào tạo kiến thức hệ thống chuyên sâu từ Backend Engineering đến System Design thông qua giải quyết tình huống sự cố thực tế trên môi trường Production.",
+  "sections": [
+    {
+      "heading": "Từ nền tảng đến kiến trúc",
+      "timestamp": "00:09",
+      "points": [
+        "Đào tạo 4 trụ cột: Backend Engineering, Database Internals, Distributed Systems và System Design."
+      ]
+    },
+    {
+      "heading": "Tư duy xử lý Production",
+      "timestamp": "00:19",
+      "points": [
+        "Rèn luyện tư duy phân tích sự cố, hiểu nguyên lý vận hành và đánh giá trade-off để đưa ra quyết định kỹ thuật tốt hơn."
+      ]
+    }
+  ],
+  "topics": [
+    "System Design",
+    "Backend Engineering",
+    "Production"
+  ],
+  "summarized_at": "2026-12-10T11:02:33.255045+00:00"
+}
