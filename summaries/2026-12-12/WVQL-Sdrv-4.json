@@ -1,0 +1,48 @@
+{
+  "video_id": "WVQL-Sdrv-4",
+  "title": "Controller chạy 42ms nhưng User chờ 1.8 giây — Request đi qua Server như thế nào?",
+  "channel": "TechCraft Official",
+  "channel_id": "UCh-RdIcgtv6aCLp3nUKUklQ",
+  "published": "2026-12-11T13:00:13+00:00",
+  "url": "https://www.youtube.com/watch?v=WVQL-Sdrv-4",
+  "thumbnail": "https://i.ytimg.com/vi/WVQL-Sdrv-4/mqdefault.jpg",
+  "core": "Độ trễ hệ thống phần lớn do request phải xếp hàng chờ ở kernel, proxy, runtime queue và DB pool, chứ không nằm ở thời gian chạy code trong controller.",
+  "sections": [
+    {
+      "heading": "Các ranh giới gây nghẽn ẩn",
+      "timestamp": "01:52",
+      "points": [
+        "Độ trễ bốc hơi ngoài controller chủ yếu do kẹt ở TLS handshake, proxy buffer, và kernel socket backlog trước khi chạm tới CPU."
+      ]
+    },
+    {
+      "heading": "Bản chất Request trong hệ thống",
+      "timestamp": "03:40",
+      "points": [
+        "Request là một unit of work độc lập, không bị ràng buộc cố định vào một TCP connection hay một worker thread cụ thể."
+      ]
+    },
+    {
+      "heading": "Sai lầm tối ưu sai điểm nghẽn",
+      "timestamp": "07:24",
+      "points": [
+        "Cắt giảm controller từ 60ms xuống 25ms hoàn toàn vô nghĩa nếu request vẫn kẹt 300ms do proxy retry và 420ms ở worker queue.",
+        "Tự ý tăng worker để xả hàng đợi dễ tạo sóng kết nối đánh sập database phía sau."
+      ]
+    },
+    {
+      "heading": "Giải pháp và thay đổi tư duy",
+      "timestamp": "08:25",
+      "points": [
+        "Dùng end-to-end tracing để soi toàn bộ hành trình nhưng cần lưu ý rủi ro chi phí overhead và high-cardinality.",
+        "Thay vì tìm mã chạy chậm, hãy định vị request đang xếp hàng chờ tài nguyên nào giải phóng."
+      ]
+    }
+  ],
+  "topics": [
+    "Backend Architecture",
+    "Performance Optimization",
+    "Latency Bottleneck"
+  ],
+  "summarized_at": "2026-12-12T12:07:29.948782+00:00"
+}

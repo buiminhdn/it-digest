@@ -1,0 +1,6 @@
+{
+  "highlights": [
+    "Độ trễ hệ thống phần lớn do request phải xếp hàng chờ ở kernel, proxy, runtime queue và DB pool, chứ không nằm ở thời gian chạy code trong controller."
+  ],
+  "themes": []
+}
