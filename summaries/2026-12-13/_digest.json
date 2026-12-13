@@ -1,0 +1,6 @@
+{
+  "highlights": [
+    "Trạng thái online không phải giá trị boolean tức thì mà là xác suất do server suy luận dựa trên mốc thời gian của tín hiệu heartbeat cuối cùng."
+  ],
+  "themes": []
+}

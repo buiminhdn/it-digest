@@ -1,0 +1,42 @@
+{
+  "video_id": "aPS1O8VgqCo",
+  "title": "Ảo Tưởng Của \"Online\": Messenger & Discord Thiết Kế Chấm Xanh Như Thế Nào?",
+  "channel": "TechCraft Official",
+  "channel_id": "UCh-RdIcgtv6aCLp3nUKUklQ",
+  "published": "2026-12-13T09:30:39+00:00",
+  "url": "https://www.youtube.com/watch?v=aPS1O8VgqCo",
+  "thumbnail": "https://i.ytimg.com/vi/aPS1O8VgqCo/mqdefault.jpg",
+  "core": "Trạng thái online không phải giá trị boolean tức thì mà là xác suất do server suy luận dựa trên mốc thời gian của tín hiệu heartbeat cuối cùng.",
+  "sections": [
+    {
+      "heading": "Điểm mù của server",
+      "timestamp": "01:31",
+      "points": [
+        "Server không thể tự biết kết nối đã ngắt khi thiết bị sập nguồn, mất sóng đột ngột hoặc bị ép đóng app vì không có thông báo đóng gửi về."
+      ]
+    },
+    {
+      "heading": "Nghịch lý Heartbeat",
+      "timestamp": "02:16",
+      "points": [
+        "Client định kỳ gửi tín hiệu heartbeat (ví dụ chu kỳ 30 giây) để báo hiệu thiết bị vẫn hoạt động.",
+        "Khi mất tín hiệu ở giây thứ 40, server rơi vào thế tiến thoái lưỡng nan giữa báo offline nhầm do mạng chập chờn hoặc tiếp tục hiển thị online sai thực tế."
+      ]
+    },
+    {
+      "heading": "Bản chất xác suất và Realtime",
+      "timestamp": "03:59",
+      "points": [
+        "Backend tính toán online dưới dạng xác suất dựa trên timestamp của tín hiệu cuối, thay vì kiểm tra trạng thái nhị phân.",
+        "Các nhãn như 'Active now', 'Last seen' giúp hệ thống che giấu độ trễ mạng thay vì cam kết độ chính xác tuyệt đối.",
+        "Realtime trong phần mềm thực chất chỉ là độ trễ đủ nhỏ để đánh lừa cảm giác của người dùng."
+      ]
+    }
+  ],
+  "topics": [
+    "System Design",
+    "Backend Architecture",
+    "Realtime Communication"
+  ],
+  "summarized_at": "2026-12-13T09:54:09.397242+00:00"
+}
