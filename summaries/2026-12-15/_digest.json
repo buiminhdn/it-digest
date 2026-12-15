@@ -1,0 +1,6 @@
+{
+  "highlights": [
+    "Tăng connection pool không làm tăng năng lực xử lý của database mà dễ gây sập hệ thống do bão hòa CPU và tranh chấp tài nguyên. Bản chất connection pool là một bộ điều tiết đồng thời (concurrency governor) để bảo vệ database."
+  ],
+  "themes": []
+}

@@ -1,0 +1,47 @@
+{
+  "video_id": "8s1xlY-gbE8",
+  "title": "Connection Pool trong Production: Vì sao tăng Pool Size lại làm sập Database?",
+  "channel": "TechCraft Official",
+  "channel_id": "UCh-RdIcgtv6aCLp3nUKUklQ",
+  "published": "2026-12-15T13:00:21+00:00",
+  "url": "https://www.youtube.com/watch?v=8s1xlY-gbE8",
+  "thumbnail": "https://i.ytimg.com/vi/8s1xlY-gbE8/mqdefault.jpg",
+  "core": "Tăng connection pool không làm tăng năng lực xử lý của database mà dễ gây sập hệ thống do bão hòa CPU và tranh chấp tài nguyên. Bản chất connection pool là một bộ điều tiết đồng thời (concurrency governor) để bảo vệ database.",
+  "sections": [
+    {
+      "heading": "Bẫy tăng pool size",
+      "timestamp": "00:18",
+      "points": [
+        "Tăng pool từ 20 lên 100 trên 12 instances khiến active sessions tăng vọt, gây nghẽn CPU và disk I/O do context switching."
+      ]
+    },
+    {
+      "heading": "Tối ưu Transaction Boundary",
+      "timestamp": "02:41",
+      "points": [
+        "Tách API call bên ngoài (900ms) ra khỏi transaction giúp giảm thời gian giữ connection từ 927ms xuống còn 27ms SQL thuần túy."
+      ]
+    },
+    {
+      "heading": "Rủi ro từ Autoscaling",
+      "timestamp": "04:11",
+      "points": [
+        "Autoscale từ 10 lên 40 instances với pool cố định 40 sẽ xả thẳng 1.600 kết nối vào database, kích hoạt vòng xoáy sụp đổ."
+      ]
+    },
+    {
+      "heading": "Chiến lược quản trị kết nối",
+      "timestamp": "05:10",
+      "points": [
+        "Chủ động xếp hàng và fail-fast tại tầng Application thay vì đẩy hàng đợi làm nghẽn Database.",
+        "Quy tắc Timeout Chain: Acquire Timeout của pool bắt buộc phải ngắn hơn thời hạn chờ của Client Deadline."
+      ]
+    }
+  ],
+  "topics": [
+    "Database",
+    "System Design",
+    "Backend Optimization"
+  ],
+  "summarized_at": "2026-12-15T16:24:17.209200+00:00"
+}
