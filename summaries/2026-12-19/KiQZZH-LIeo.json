@@ -1,0 +1,46 @@
+{
+  "video_id": "KiQZZH-LIeo",
+  "title": "Vì Sao Phần Lớn Database Design Vỡ Khi Lên Production? | Production Database Design P1",
+  "channel": "TechCraft Official",
+  "channel_id": "UCh-RdIcgtv6aCLp3nUKUklQ",
+  "published": "2026-12-18T12:30:38+00:00",
+  "url": "https://www.youtube.com/watch?v=KiQZZH-LIeo",
+  "thumbnail": "https://i.ytimg.com/vi/KiQZZH-LIeo/mqdefault.jpg",
+  "core": "Database thất bại trên Production chủ yếu do thiết kế chỉ lưu trạng thái hiện tại thay vì bằng chứng lịch sử, khiến dữ liệu mất khả năng kiểm toán khi xảy ra tranh chấp nghiệp vụ.",
+  "sections": [
+    {
+      "heading": "Món nợ mô hình hóa dữ liệu",
+      "timestamp": "00:00",
+      "points": [
+        "Database bị vỡ thường do thiết kế chuẩn kỹ thuật nhưng không còn phản ánh đúng logic nghiệp vụ thực tế."
+      ]
+    },
+    {
+      "heading": "Trạng thái hiện tại vs Bằng chứng",
+      "timestamp": "01:52",
+      "points": [
+        "Chỉ lưu số dư hiện tại giúp tối ưu tốc độ đọc nhưng làm mất hoàn toàn vết lịch sử giao dịch khi phát sinh khiếu nại."
+      ]
+    },
+    {
+      "heading": "Rủi ro từ vá lỗi thủ công",
+      "timestamp": "04:04",
+      "points": [
+        "Dùng lệnh UPDATE sửa trực tiếp dữ liệu sẽ làm mất bằng chứng nhân quả và khiến sự cố lặp lại nghiêm trọng hơn."
+      ]
+    },
+    {
+      "heading": "Thiết kế mô hình theo rủi ro",
+      "timestamp": "06:08",
+      "points": [
+        "Giao dịch tài chính bắt buộc phải lưu sổ cái bất biến, trong khi cấu hình giao diện chỉ cần lưu trạng thái hiện tại."
+      ]
+    }
+  ],
+  "topics": [
+    "Database Design",
+    "System Architecture",
+    "Data Audit"
+  ],
+  "summarized_at": "2026-12-19T01:54:08.661294+00:00"
+}

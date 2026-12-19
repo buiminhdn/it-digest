@@ -1,0 +1,6 @@
+{
+  "highlights": [
+    "Database thất bại trên Production chủ yếu do thiết kế chỉ lưu trạng thái hiện tại thay vì bằng chứng lịch sử, khiến dữ liệu mất khả năng kiểm toán khi xảy ra tranh chấp nghiệp vụ."
+  ],
+  "themes": []
+}
